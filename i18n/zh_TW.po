@@ -6,14 +6,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0-20260119\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-29 04:39+0000\n"
-"PO-Revision-Date: 2026-05-29 04:39+0000\n"
+"POT-Creation-Date: 2026-12-27 00:00+0000\n"
+"PO-Revision-Date: 2026-12-27 00:00+0000\n"
 "Last-Translator: \n"
 "Language-Team: \n"
+"Language: zh_TW\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: \n"
-"Plural-Forms: \n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 
 #. module: maintenance_portal
 #: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_maintenance_request_detail
@@ -267,6 +268,18 @@ msgstr "外部廠商"
 #. module: maintenance_portal
 #. odoo-python
 #: code:addons/maintenance_portal/models/maintenance_request.py:0
+msgid "Portal notes are limited to %s characters."
+msgstr "入口網站備註最多 %s 個字元。"
+
+#. module: maintenance_portal
+#. odoo-python
+#: code:addons/maintenance_portal/models/maintenance_request.py:0
+msgid "Portal notes must be text."
+msgstr "入口網站備註必須是文字。"
+
+#. module: maintenance_portal
+#. odoo-python
+#: code:addons/maintenance_portal/models/maintenance_request.py:0
 msgid "Portal notes updated by portal user."
 msgstr "外部廠商已更新備註。"
 
@@ -275,6 +288,12 @@ msgstr "外部廠商已更新備註。"
 #: code:addons/maintenance_portal/models/maintenance_request.py:0
 msgid "Portal users are not allowed to modify: %s"
 msgstr "入口網站使用者不允許修改：%s"
+
+#. module: maintenance_portal
+#. odoo-python
+#: code:addons/maintenance_portal/models/portal_mail_guard.py:0
+msgid "Portal users can only follow or unfollow documents for themselves."
+msgstr "入口網站使用者只能替自己關注或取消關注文件。"
 
 #. module: maintenance_portal
 #: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_maintenance_request_detail
@@ -341,6 +360,20 @@ msgid "This document does not exist."
 msgstr "此文件不存在。"
 
 #. module: maintenance_portal
+#. odoo-python
+#: code:addons/maintenance_portal/models/maintenance_request.py:0
+msgid ""
+"This maintenance request is already closed and can no longer be updated from"
+" the portal."
+msgstr "此保養請求已結案，無法再從入口網站更新。"
+
+#. module: maintenance_portal
+#. odoo-python
+#: code:addons/maintenance_portal/models/maintenance_request.py:0
+msgid "This maintenance request is archived."
+msgstr "此保養請求已封存。"
+
+#. module: maintenance_portal
 #: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_my_maintenance
 msgid "View and update maintenance request progress"
 msgstr "查看及更新保養請求進度"
@@ -349,6 +382,14 @@ msgstr "查看及更新保養請求進度"
 #: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_my_maintenance
 msgid "View your assigned maintenance equipment"
 msgstr "查看您被指派的保養設備"
+
+#. module: maintenance_portal
+#. odoo-python
+#: code:addons/maintenance_portal/models/maintenance_request.py:0
+msgid ""
+"Work can only be started on a maintenance request that is still in its first"
+" stage."
+msgstr "只有仍在第一個階段的保養請求才能開始作業。"
 
 #. module: maintenance_portal
 #. odoo-python
@@ -361,40 +402,3 @@ msgstr "您沒有存取此文件的權限。"
 #: code:addons/maintenance_portal/models/maintenance_request.py:0
 msgid "You do not have access to this maintenance request."
 msgstr "您沒有存取此保養請求的權限。"
-
-#. module: maintenance_portal
-#. odoo-python
-#: code:addons/maintenance_portal/models/maintenance_request.py:0
-msgid "This maintenance request is already closed and can no longer be updated from the portal."
-msgstr "此保養請求已結案，無法再從入口網站更新。"
-
-#. module: maintenance_portal
-#. odoo-python
-#: code:addons/maintenance_portal/models/maintenance_request.py:0
-msgid "Work can only be started on a maintenance request that is still in its first stage."
-msgstr "只有仍在第一個階段的保養請求才能開始作業。"
-
-#. module: maintenance_portal
-#. odoo-python
-#: code:addons/maintenance_portal/models/maintenance_request.py:0
-msgid "Portal notes must be text."
-msgstr "入口網站備註必須是文字。"
-
-#. module: maintenance_portal
-#. odoo-python
-#: code:addons/maintenance_portal/models/maintenance_request.py:0
-#, python-format
-msgid "Portal notes are limited to %s characters."
-msgstr "入口網站備註最多 %s 個字元。"
-
-#. module: maintenance_portal
-#. odoo-python
-#: code:addons/maintenance_portal/models/maintenance_request.py:0
-msgid "This maintenance request is archived."
-msgstr "此保養請求已封存。"
-
-#. module: maintenance_portal
-#. odoo-python
-#: code:addons/maintenance_portal/models/portal_mail_guard.py:0
-msgid "Portal users can only follow or unfollow documents for themselves."
-msgstr "入口網站使用者只能替自己關注或取消關注文件。"

@@ -6,102 +6,96 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-27 12:00+0000\n"
-"PO-Revision-Date: 2026-05-27 12:00+0000\n"
+"POT-Creation-Date: 2026-12-27 00:00+0000\n"
+"PO-Revision-Date: 2026-12-27 00:00+0000\n"
 "Last-Translator: \n"
 "Language-Team: \n"
-"Language: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: \n"
 
 #. module: maintenance_portal
-#: model:ir.model.fields,field_description:maintenance_portal.field_maintenance_equipment__portal_user_ids
-#: model:ir.model.fields,field_description:maintenance_portal.field_maintenance_request__portal_user_ids
-msgid "Portal Users"
+#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_maintenance_request_detail
+msgid "<i class=\"fa fa-check me-1\"/>Mark as Done"
 msgstr ""
 
 #. module: maintenance_portal
-#: model:ir.model.fields,help:maintenance_portal.field_maintenance_equipment__portal_user_ids
-msgid "External vendors who can view this equipment in portal"
+#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_maintenance_request_detail
+msgid "<i class=\"fa fa-play me-1\"/>Start Work"
 msgstr ""
 
 #. module: maintenance_portal
-#: model:ir.model.fields,help:maintenance_portal.field_maintenance_request__portal_user_ids
-msgid "External vendors who can view and update this request in portal"
+#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_maintenance_request_detail
+msgid "<small class=\"text-end\">Stage:</small>"
 msgstr ""
 
 #. module: maintenance_portal
-#: model:ir.model.fields,field_description:maintenance_portal.field_maintenance_request__portal_notes
-msgid "Portal Notes"
+#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_equipment_detail
+msgid "<small class=\"text-muted\">Category</small>"
 msgstr ""
 
 #. module: maintenance_portal
-#: model:ir.model.fields,help:maintenance_portal.field_maintenance_request__portal_notes
-msgid "Notes from portal user about the maintenance work performed"
+#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_maintenance_request_detail
+msgid "<small class=\"text-muted\">Progress</small>"
 msgstr ""
 
 #. module: maintenance_portal
-#: model:ir.rule,name:maintenance_portal.equipment_portal_rule
-msgid "Portal: Equipment Access"
+#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_maintenance_request_detail
+msgid "<small class=\"text-muted\">Stage</small>"
 msgstr ""
 
 #. module: maintenance_portal
-#: model:ir.rule,name:maintenance_portal.request_portal_rule
-msgid "Portal: Maintenance Request Access"
+#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_maintenance_request_detail
+msgid ""
+"<span class=\"text-success\">\n"
+"                                            <i class=\"fa fa-check-circle me-1\"/>Completed\n"
+"                                        </span>"
 msgstr ""
 
 #. module: maintenance_portal
-#: model:ir.rule,name:maintenance_portal.stage_portal_rule
-msgid "Portal: Maintenance Stage Access"
+#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_equipment_detail
+msgid "<strong>Assigned Date:</strong>"
 msgstr ""
 
 #. module: maintenance_portal
-#: model:ir.rule,name:maintenance_portal.category_portal_rule
-msgid "Portal: Equipment Category Access"
+#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_maintenance_request_detail
+msgid "<strong>Category:</strong>"
 msgstr ""
 
 #. module: maintenance_portal
-#. odoo-python
-#: code:addons/maintenance_portal/controllers/portal.py:0
-msgid "Name"
+#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_maintenance_request_detail
+msgid "<strong>Equipment:</strong>"
 msgstr ""
 
 #. module: maintenance_portal
-#. odoo-python
-#: code:addons/maintenance_portal/controllers/portal.py:0
-msgid "Serial Number"
+#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_equipment_detail
+msgid "<strong>Location:</strong>"
 msgstr ""
 
 #. module: maintenance_portal
-#. odoo-python
-#: code:addons/maintenance_portal/controllers/portal.py:0
-msgid "Category"
+#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_maintenance_request_detail
+msgid "<strong>Maintenance Type:</strong>"
 msgstr ""
 
 #. module: maintenance_portal
-#. odoo-python
-#: code:addons/maintenance_portal/controllers/portal.py:0
-msgid "Request"
+#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_equipment_detail
+msgid "<strong>Model:</strong>"
 msgstr ""
 
 #. module: maintenance_portal
-#. odoo-python
-#: code:addons/maintenance_portal/controllers/portal.py:0
-msgid "Equipment"
+#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_maintenance_request_detail
+msgid "<strong>Request Date:</strong>"
 msgstr ""
 
 #. module: maintenance_portal
-#. odoo-python
-#: code:addons/maintenance_portal/controllers/portal.py:0
-msgid "Newest"
+#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_maintenance_request_detail
+msgid "<strong>Scheduled Date:</strong>"
 msgstr ""
 
 #. module: maintenance_portal
-#. odoo-python
-#: code:addons/maintenance_portal/controllers/portal.py:0
-msgid "Stage"
+#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_equipment_detail
+msgid "<strong>Serial Number:</strong>"
 msgstr ""
 
 #. module: maintenance_portal
@@ -112,45 +106,86 @@ msgstr ""
 
 #. module: maintenance_portal
 #. odoo-python
-#: code:addons/maintenance_portal/models/maintenance_request.py:0
-#, python-format
-msgid "Status updated to \"%s\" by portal user."
+#: code:addons/maintenance_portal/controllers/portal.py:0
+#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_my_equipments
+msgid "Category"
 msgstr ""
 
 #. module: maintenance_portal
-#. odoo-python
-#: code:addons/maintenance_portal/models/maintenance_request.py:0
-msgid "Portal notes updated by portal user."
+#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_equipment_detail
+#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_maintenance_request_detail
+msgid "Communication history"
+msgstr ""
+
+#. module: maintenance_portal
+#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_maintenance_request_detail
+msgid "Corrective"
+msgstr ""
+
+#. module: maintenance_portal
+#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_equipment_detail
+#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_my_maintenance_requests
+msgid "Date"
+msgstr ""
+
+#. module: maintenance_portal
+#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_maintenance_request_detail
+msgid "Description"
 msgstr ""
 
 #. module: maintenance_portal
 #. odoo-python
 #: code:addons/maintenance_portal/controllers/portal.py:0
-msgid "This document does not exist."
+#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_breadcrumbs_maintenance
+#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_equipment_detail
+#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_my_equipments
+#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_my_maintenance_requests
+msgid "Equipment"
 msgstr ""
 
 #. module: maintenance_portal
-#. odoo-python
-#: code:addons/maintenance_portal/controllers/portal.py:0
-msgid "You do not have access to this document."
+#: model:ir.model.fields,help:maintenance_portal.field_maintenance_request__portal_user_ids
+msgid "External vendors who can view and update this request in portal"
 msgstr ""
 
 #. module: maintenance_portal
-#. odoo-python
-#: code:addons/maintenance_portal/models/maintenance_request.py:0
-#, python-format
-msgid "Portal users are not allowed to modify: %s"
+#: model:ir.model.fields,help:maintenance_portal.field_maintenance_equipment__portal_user_ids
+msgid "External vendors who can view this equipment in portal"
 msgstr ""
 
 #. module: maintenance_portal
-#. odoo-python
-#: code:addons/maintenance_portal/models/maintenance_request.py:0
-msgid "You do not have access to this maintenance request."
+#: model_terms:ir.ui.view,arch_db:maintenance_portal.maintenance_equipment_view_search_portal
+#: model_terms:ir.ui.view,arch_db:maintenance_portal.maintenance_request_view_search_portal
+msgid "Has Portal Users"
 msgstr ""
 
 #. module: maintenance_portal
+#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_equipment_detail
+#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_maintenance_request_detail
+msgid "History"
+msgstr ""
+
+#. module: maintenance_portal
+#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_breadcrumbs_maintenance
 #: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_my_home_maintenance
+#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_my_maintenance
 msgid "Maintenance"
+msgstr ""
+
+#. module: maintenance_portal
+#: model:ir.model,name:maintenance_portal.model_maintenance_equipment
+msgid "Maintenance Equipment"
+msgstr ""
+
+#. module: maintenance_portal
+#: model:ir.model,name:maintenance_portal.model_maintenance_request
+msgid "Maintenance Request"
+msgstr ""
+
+#. module: maintenance_portal
+#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_my_maintenance
+#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_my_maintenance_requests
+msgid "Maintenance Requests"
 msgstr ""
 
 #. module: maintenance_portal
@@ -159,59 +194,23 @@ msgid "Manage equipment and maintenance requests"
 msgstr ""
 
 #. module: maintenance_portal
-#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_breadcrumbs_maintenance
-#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_my_maintenance
-msgid "Maintenance"
-msgstr ""
-
-#. module: maintenance_portal
-#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_breadcrumbs_maintenance
-msgid "Equipment"
-msgstr ""
-
-#. module: maintenance_portal
-#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_breadcrumbs_maintenance
-msgid "Requests"
-msgstr ""
-
-#. module: maintenance_portal
 #: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_my_maintenance
 msgid "My Equipment"
 msgstr ""
 
 #. module: maintenance_portal
-#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_my_maintenance
-msgid "View your assigned maintenance equipment"
-msgstr ""
-
-#. module: maintenance_portal
-#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_my_maintenance
-msgid "Maintenance Requests"
-msgstr ""
-
-#. module: maintenance_portal
-#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_my_maintenance
-msgid "View and update maintenance request progress"
-msgstr ""
-
-#. module: maintenance_portal
+#. odoo-python
+#: code:addons/maintenance_portal/controllers/portal.py:0
+#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_equipment_detail
 #: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_my_equipments
-msgid "Equipment"
+#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_my_maintenance_requests
+msgid "Name"
 msgstr ""
 
 #. module: maintenance_portal
-#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_my_equipments
-msgid "Serial No."
-msgstr ""
-
-#. module: maintenance_portal
-#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_my_equipments
-msgid "Location"
-msgstr ""
-
-#. module: maintenance_portal
-#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_my_equipments
-msgid "View details"
+#. odoo-python
+#: code:addons/maintenance_portal/controllers/portal.py:0
+msgid "Newest"
 msgstr ""
 
 #. module: maintenance_portal
@@ -220,58 +219,8 @@ msgid "No equipment assigned to you."
 msgstr ""
 
 #. module: maintenance_portal
-#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_equipment_detail
-#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_maintenance_request_detail
-msgid "<i class=\"fa fa-arrow-left\"/>Back to list"
-msgstr ""
-
-#. module: maintenance_portal
-#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_equipment_detail
-msgid ""
-"<span class=\"wt-dot wt-dot-primary\"/>\n"
-"                            Equipment Information"
-msgstr ""
-
-#. module: maintenance_portal
-#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_equipment_detail
-msgid "Serial Number"
-msgstr ""
-
-#. module: maintenance_portal
-#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_equipment_detail
-msgid "Category"
-msgstr ""
-
-#. module: maintenance_portal
-#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_equipment_detail
-msgid "Location"
-msgstr ""
-
-#. module: maintenance_portal
-#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_equipment_detail
-msgid "Model"
-msgstr ""
-
-#. module: maintenance_portal
-#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_equipment_detail
-msgid "Assigned Date"
-msgstr ""
-
-#. module: maintenance_portal
-#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_equipment_detail
-msgid "Notes"
-msgstr ""
-
-#. module: maintenance_portal
-#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_equipment_detail
-msgid ""
-"<span class=\"wt-dot wt-dot-cyan\"/>\n"
-"                            Related Maintenance Requests"
-msgstr ""
-
-#. module: maintenance_portal
-#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_equipment_detail
-msgid "Date"
+#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_my_maintenance_requests
+msgid "No maintenance requests assigned to you."
 msgstr ""
 
 #. module: maintenance_portal
@@ -281,128 +230,23 @@ msgstr ""
 
 #. module: maintenance_portal
 #: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_equipment_detail
-#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_maintenance_request_detail
-msgid ""
-"<span class=\"wt-dot wt-dot-lilac\"/>\n"
-"                            Comments &amp; Discussion"
+msgid "Notes"
 msgstr ""
 
 #. module: maintenance_portal
-#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_my_maintenance_requests
-msgid "Maintenance Requests"
+#: model_terms:ir.ui.view,arch_db:maintenance_portal.maintenance_request_view_form_portal
+msgid "Notes from external vendor will appear here..."
 msgstr ""
 
 #. module: maintenance_portal
-#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_my_maintenance_requests
-msgid "Equipment"
+#: model:ir.model.fields,help:maintenance_portal.field_maintenance_request__portal_notes
+msgid "Notes from portal user about the maintenance work performed"
 msgstr ""
 
 #. module: maintenance_portal
-#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_my_maintenance_requests
-msgid "Date"
-msgstr ""
-
-#. module: maintenance_portal
-#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_my_maintenance_requests
-msgid "View details"
-msgstr ""
-
-#. module: maintenance_portal
-#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_my_maintenance_requests
-msgid "No maintenance requests assigned to you."
-msgstr ""
-
-#. module: maintenance_portal
-#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_maintenance_request_detail
-msgid ""
-"<span class=\"wt-dot wt-dot-primary\"/>\n"
-"                            Status Progress"
-msgstr ""
-
-#. module: maintenance_portal
-#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_maintenance_request_detail
-msgid ""
-"<span class=\"wt-dot wt-dot-primary\"/>\n"
-"                            Request Information"
-msgstr ""
-
-#. module: maintenance_portal
-#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_maintenance_request_detail
-msgid "Request Name"
-msgstr ""
-
-#. module: maintenance_portal
-#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_maintenance_request_detail
-msgid "Equipment"
-msgstr ""
-
-#. module: maintenance_portal
-#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_maintenance_request_detail
-msgid "Category"
-msgstr ""
-
-#. module: maintenance_portal
-#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_maintenance_request_detail
-msgid "Maintenance Type"
-msgstr ""
-
-#. module: maintenance_portal
-#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_maintenance_request_detail
-msgid "Corrective"
-msgstr ""
-
-#. module: maintenance_portal
-#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_maintenance_request_detail
-msgid "Preventive"
-msgstr ""
-
-#. module: maintenance_portal
-#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_maintenance_request_detail
-msgid "Request Date"
-msgstr ""
-
-#. module: maintenance_portal
-#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_maintenance_request_detail
-msgid "Scheduled Date"
-msgstr ""
-
-#. module: maintenance_portal
-#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_maintenance_request_detail
-msgid "Current Stage"
-msgstr ""
-
-#. module: maintenance_portal
-#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_maintenance_request_detail
-msgid "Description"
-msgstr ""
-
-#. module: maintenance_portal
-#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_maintenance_request_detail
-msgid ""
-"<span class=\"wt-dot wt-dot-green\"/>\n"
-"                            Update Status"
-msgstr ""
-
-#. module: maintenance_portal
-#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_maintenance_request_detail
-msgid "<i class=\"fa fa-play\"/>Start Work (In Progress)"
-msgstr ""
-
-#. module: maintenance_portal
-#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_maintenance_request_detail
-msgid "<i class=\"fa fa-check\"/>Mark as Done"
-msgstr ""
-
-#. module: maintenance_portal
-#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_maintenance_request_detail
-msgid ""
-"<i class=\"fa fa-check-circle\"/>\n"
-"                                        This request has been completed."
-msgstr ""
-
-#. module: maintenance_portal
-#: model_terms:ir.ui.view,arch_db:maintenance_portal.maintenance_equipment_view_search_portal
-msgid "Has Portal Users"
+#: model:ir.model.fields,field_description:maintenance_portal.field_maintenance_request__portal_notes
+#: model_terms:ir.ui.view,arch_db:maintenance_portal.maintenance_request_view_form_portal
+msgid "Portal Notes"
 msgstr ""
 
 #. module: maintenance_portal
@@ -412,15 +256,15 @@ msgid "Portal User"
 msgstr ""
 
 #. module: maintenance_portal
-#. odoo-python
-#: code:addons/maintenance_portal/models/maintenance_request.py:0
-msgid "This maintenance request is already closed and can no longer be updated from the portal."
+#: model:ir.model.fields,field_description:maintenance_portal.field_maintenance_equipment__portal_user_ids
+#: model:ir.model.fields,field_description:maintenance_portal.field_maintenance_request__portal_user_ids
+msgid "Portal Users"
 msgstr ""
 
 #. module: maintenance_portal
 #. odoo-python
 #: code:addons/maintenance_portal/models/maintenance_request.py:0
-msgid "Work can only be started on a maintenance request that is still in its first stage."
+msgid "Portal notes are limited to %s characters."
 msgstr ""
 
 #. module: maintenance_portal
@@ -432,8 +276,91 @@ msgstr ""
 #. module: maintenance_portal
 #. odoo-python
 #: code:addons/maintenance_portal/models/maintenance_request.py:0
-#, python-format
-msgid "Portal notes are limited to %s characters."
+msgid "Portal notes updated by portal user."
+msgstr ""
+
+#. module: maintenance_portal
+#. odoo-python
+#: code:addons/maintenance_portal/models/maintenance_request.py:0
+msgid "Portal users are not allowed to modify: %s"
+msgstr ""
+
+#. module: maintenance_portal
+#. odoo-python
+#: code:addons/maintenance_portal/models/portal_mail_guard.py:0
+msgid "Portal users can only follow or unfollow documents for themselves."
+msgstr ""
+
+#. module: maintenance_portal
+#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_maintenance_request_detail
+msgid "Preventive"
+msgstr ""
+
+#. module: maintenance_portal
+#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_equipment_detail
+msgid "Related Maintenance Requests"
+msgstr ""
+
+#. module: maintenance_portal
+#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_equipment_detail
+msgid "Related Requests"
+msgstr ""
+
+#. module: maintenance_portal
+#. odoo-python
+#: code:addons/maintenance_portal/controllers/portal.py:0
+#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_maintenance_request_detail
+msgid "Request"
+msgstr ""
+
+#. module: maintenance_portal
+#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_breadcrumbs_maintenance
+msgid "Requests"
+msgstr ""
+
+#. module: maintenance_portal
+#: model_terms:ir.ui.view,arch_db:maintenance_portal.maintenance_equipment_view_form_portal
+#: model_terms:ir.ui.view,arch_db:maintenance_portal.maintenance_request_view_form_portal
+msgid "Select external vendors..."
+msgstr ""
+
+#. module: maintenance_portal
+#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_my_equipments
+msgid "Serial No"
+msgstr ""
+
+#. module: maintenance_portal
+#. odoo-python
+#: code:addons/maintenance_portal/controllers/portal.py:0
+msgid "Serial Number"
+msgstr ""
+
+#. module: maintenance_portal
+#. odoo-python
+#: code:addons/maintenance_portal/controllers/portal.py:0
+#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_equipment_detail
+#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_my_maintenance_requests
+msgid "Stage"
+msgstr ""
+
+#. module: maintenance_portal
+#. odoo-python
+#: code:addons/maintenance_portal/models/maintenance_request.py:0
+msgid "Status updated to \"%s\" by portal user."
+msgstr ""
+
+#. module: maintenance_portal
+#. odoo-python
+#: code:addons/maintenance_portal/controllers/portal.py:0
+msgid "This document does not exist."
+msgstr ""
+
+#. module: maintenance_portal
+#. odoo-python
+#: code:addons/maintenance_portal/models/maintenance_request.py:0
+msgid ""
+"This maintenance request is already closed and can no longer be updated from"
+" the portal."
 msgstr ""
 
 #. module: maintenance_portal
@@ -443,7 +370,31 @@ msgid "This maintenance request is archived."
 msgstr ""
 
 #. module: maintenance_portal
+#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_my_maintenance
+msgid "View and update maintenance request progress"
+msgstr ""
+
+#. module: maintenance_portal
+#: model_terms:ir.ui.view,arch_db:maintenance_portal.portal_my_maintenance
+msgid "View your assigned maintenance equipment"
+msgstr ""
+
+#. module: maintenance_portal
 #. odoo-python
-#: code:addons/maintenance_portal/models/portal_mail_guard.py:0
-msgid "Portal users can only follow or unfollow documents for themselves."
+#: code:addons/maintenance_portal/models/maintenance_request.py:0
+msgid ""
+"Work can only be started on a maintenance request that is still in its first"
+" stage."
+msgstr ""
+
+#. module: maintenance_portal
+#. odoo-python
+#: code:addons/maintenance_portal/controllers/portal.py:0
+msgid "You do not have access to this document."
+msgstr ""
+
+#. module: maintenance_portal
+#. odoo-python
+#: code:addons/maintenance_portal/models/maintenance_request.py:0
+msgid "You do not have access to this maintenance request."
 msgstr ""
